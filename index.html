@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>William — UI/UX Junior Designer</title>
+  <meta name="description" content="Portfolio of William, a UI/UX junior designer focused on clean, usable interfaces." />
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Go to home">William<span class="dot">•</span>Design</a>
+
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html#home" class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero" role="banner">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Hi, I’m <span class="highlight">William</span>.</h1>
+        <p class="lead">UI/UX Junior Designer who enjoys solving problems with simple, usable layouts.</p>
+        <a href="projects.html" class="button">See Projects</a>
+      </div>
+
+      <div class="hero-media">
+        <img
+          src="images/WechatIMG354.jpg"
+          alt="William"
+          width="800" height="500" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container split">
+        <div>
+          <h2>About Me</h2>
+          <p>
+            I’m William, a UI/UX junior designer interested in typography, color systems, and clear navigation.
+            I prototype with Figma and build basic HTML/CSS/JS to test ideas quickly.
+          </p>
+          <ul class="checklist" role="list">
+            <li>Wireframing & low-fi prototyping</li>
+            <li>Usability testing with friends & peers</li>
+            <li>Basic responsive HTML/CSS layouts</li>
+          </ul>
+        </div>
+        <div>
+          <img
+            src="images/WechatIMG355.jpg"
+            alt="William2"
+            width="800" height="450" loading="lazy"
+            style="border-radius: .5rem; border: 1px solid #ddd;">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section surface">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="contact-form" action="#" method="post" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="button" type="submit">Send</button>
+          <p id="form-status" class="muted" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> William — UI/UX Junior Designer</p>
+      <nav aria-label="Footer">
+        <ul class="inline-list">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="https://www.linkedin.com/in/haocheng-zhuang-515202298/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+        </ul>
+

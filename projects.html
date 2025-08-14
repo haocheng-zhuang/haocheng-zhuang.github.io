@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — William • UI/UX Junior Designer</title>
+  <meta name="description" content="Project work by William, a UI/UX junior designer." />
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Go to home">William<span class="dot">•</span>Design</a>
+
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+        ☰
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link" aria-current="page">Projects</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page hero -->
+  <section class="hero" role="banner">
+    <div class="container">
+      <h1>Projects</h1>
+      <p class="lead">Practice work and small case studies.</p>
+    </div>
+  </section>
+
+  <main id="main" class="section">
+    <div class="container">
+      <!-- Simple search/filter (script.js powers this) -->
+      <form id="filter-form" class="filters" role="search" aria-label="Project search">
+        <label for="q" class="sr-only">Search projects</label>
+        <input id="q" name="q" type="search" placeholder="Search by title or tag…" />
+        <button type="submit" class="button">Search</button>
+        <button type="reset" class="button button-ghost">Reset</button>
+      </form>
+
+      <!-- Cards rendered by script.js from the in-file PROJECTS array -->
+      <div id="project-grid" class="grid" role="list" aria-live="polite" aria-busy="true"></div>
+      <p id="results-count" class="muted" role="status" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> William — UI/UX Junior Designer</p>
+      <nav aria-label="Footer">
+        <ul class="inline-list">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="https://www.linkedin.com/in/haocheng-zhuang-515202298/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
